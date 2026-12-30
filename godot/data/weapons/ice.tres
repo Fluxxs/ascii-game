@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "ice"
+display_name = "Ice Launcher"
+description = "Freezing shards that slow and freeze."
+kind = "ice"
+damage = 12.0
+cooldown = 1.15
+max_range = 11.0
+projectile_speed = 17.0
+count = 2
+spread_degrees = 18.0
+splash = 1.3
+knockback = 0.5
+slow = 0.5
+color = Color(0.55, 0.9, 1, 1)
+sound = "ice"
+level_bonuses = Array[Dictionary]([{"count": 1}, {"splash": 0.6}, {"damage": 0.4}, {"count": 2, "rate": 0.2}])
+level_notes = PackedStringArray("+1 shard", "+0.6m frost radius", "+40% damage", "+2 shards, +20% fire rate")
+evolution_passive = "pickup_range"
+evolved_name = "Absolute Zero"
+evolved_description = "Blizzard shards that freeze solid."
+evolved_bonus = {"damage": 0.7, "count": 3, "splash": 1.0, "slow": 0.5}
+evolved_color = Color(0.9, 0.98, 1, 1)

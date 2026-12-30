@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "stalker"
+display_name = "Stalker"
+model = "stalker"
+behavior = "charge"
+health = 45.0
+speed = 2.8
+damage = 16.0
+radius = 0.55
+xp = 5
+scale = 1.0
+armor = 1.0
+mass = 1.5
+coin_chance = 0.1

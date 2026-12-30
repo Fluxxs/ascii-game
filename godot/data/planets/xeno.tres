@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="PlanetData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/planet_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "xeno"
+display_name = "NYX THETA"
+description = "A living world in endless night. Everything hunts."
+difficulty = 1.45
+boss_time = 420.0
+boss = "boss_hivemind"
+roster = PackedStringArray("crawler", "stalker", "drifter", "spitter", "carapace", "bomber", "brute")
+body_color = Color(0.55, 0.22, 0.75, 1)
+accent_color = Color(0.15, 1, 0.85, 1)
+ground_a = Color(0.07, 0.05, 0.14, 1)
+ground_b = Color(0.17, 0.09, 0.25, 1)
+vein_color = Color(0.1, 0.9, 0.85, 1)
+vein_strength = 0.8
+fog_color = Color(0.06, 0.03, 0.13, 1)
+fog_density = 0.022
+sun_color = Color(0.65, 0.65, 1, 1)
+sun_energy = 1.05
+ambient_color = Color(0.45, 0.35, 0.75, 1)
+ambient_energy = 0.65
+prop_style = "organic"
+grass_color = Color(0.4, 0.15, 0.6, 1)
+grass_density = 0.5
+hazard = "void"
+hazard_count = 18
+music_root = 73.4
+unlock_times = PackedFloat32Array(0, 35, 35, 60, 100, 140, 180)
+weights = PackedFloat32Array(40, 18, 18, 14, 12, 10, 10)

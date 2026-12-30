@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "carapace"
+display_name = "Shellback"
+model = "carapace"
+behavior = "chase"
+health = 120.0
+speed = 1.9
+damage = 15.0
+radius = 0.8
+xp = 8
+scale = 1.0
+armor = 5.0
+mass = 5.0
+coin_chance = 0.2

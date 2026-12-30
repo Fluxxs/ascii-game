@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "boss_thornmother"
+display_name = "THE THORNMOTHER"
+model = "thornmother"
+behavior = "boss"
+health = 2600.0
+speed = 2.2
+damage = 24.0
+radius = 1.7
+xp = 200
+scale = 1.0
+armor = 2.0
+mass = 60.0
+coin_chance = 1.0

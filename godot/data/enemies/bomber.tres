@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "bomber"
+display_name = "Boomsac"
+model = "bomber"
+behavior = "explode"
+health = 24.0
+speed = 3.1
+damage = 26.0
+radius = 0.5
+xp = 3
+scale = 1.0
+armor = 0.0
+mass = 1.0
+coin_chance = 0.08
